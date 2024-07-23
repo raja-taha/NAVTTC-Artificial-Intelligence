@@ -5,6 +5,8 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.naive_bayes import GaussianNB
 from sklearn.metrics import classification_report, confusion_matrix, accuracy_score, precision_score, recall_score, average_precision_score, f1_score
 
+import utils.transport
+import utils.session
 # Load the dataset
 data = pd.read_csv('../Datasets/breast-cancer.csv')
 print(data.shape)
